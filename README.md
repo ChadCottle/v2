@@ -1,12 +1,14 @@
 # Required Tools for These Labs  
 
-github repo  
-git  
+**GitHub repo**  
+  
+**git**  
+
 **GitHub CLI (gh)**, for creating pull requests and setting repo variables from the terminal. Install from the official page: https://cli.github.com/. Authenticate once with `gh auth login`
 
-AWS cli, CloudTrail, Security Hub, AWS Config  
+**AWS cli**, **CloudTrail**, **Security Hub**, **AWS Config**   
 
-Google Cloud cli  
+**Google Cloud cli**  
 
 **Terraform \(HCL\)**  
 
